@@ -1,0 +1,10 @@
+../Core/Src/MPU6500.c:16:9:MPU6500_WhoAmI	1
+../Core/Src/MPU6500.c:33:6:MPU6500_Init	1
+../Core/Src/MPU6500.c:55:6:MPU6500_AccelRead	1
+../Core/Src/MPU6500.c:66:6:MPU6500_GyroRead	1
+../Core/Src/MPU6500.c:92:6:MPU6500_Process_Data	1
+../Core/Src/MPU6500.c:138:6:MPU_Task_Display	1
+../Core/Src/MPU6500.c:155:6:MPU_Task_ReadAccel	1
+../Core/Src/MPU6500.c:160:6:MPU_Task_ReadGyro	1
+../Core/Src/MPU6500.c:165:6:MPU_Task_Process	1
+../Core/Src/MPU6500.c:186:6:mpu6500_active	2

@@ -1,0 +1,3 @@
+../Core/Src/uart_task.c:11:17:parse_uint	24	static
+../Core/Src/uart_task.c:22:12:task_id	16	static
+../Core/Src/uart_task.c:30:6:UART_Parse	48	static

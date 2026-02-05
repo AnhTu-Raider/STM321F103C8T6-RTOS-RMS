@@ -1,0 +1,8 @@
+../Core/Src/DHT22.c:14:6:microDelay	2
+../Core/Src/DHT22.c:31:9:DHT22_Start	5
+../Core/Src/DHT22.c:66:9:DHT22_Read	7
+../Core/Src/DHT22.c:99:5:DHT22_Get_Data	3
+../Core/Src/DHT22.c:122:6:DHT22_Processing	2
+../Core/Src/DHT22.c:140:6:DHT22_Display	1
+../Core/Src/DHT22.c:149:6:DHT22_State_Machine	5
+../Core/Src/DHT22.c:172:6:DHT22_init	2
